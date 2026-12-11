@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`bd79680`](https://github.com/stdlib-js/stdlib/commit/bd7968008065d4cd3a4567f38c940593acff7093) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mean` [(#17316)](https://github.com/stdlib-js/stdlib/pull/17316) _(by Razeen Shaheed)_
 -   [`69174e0`](https://github.com/stdlib-js/stdlib/commit/69174e098bbc05ec4d00c0c3fabd96e9b9317770) - **test:** migrate `stats/base/dists/bernoulli/mean` to ULP-based assertions [(#14832)](https://github.com/stdlib-js/stdlib/pull/14832) _(by Aryan Sharma)_
 -   [`4a927af`](https://github.com/stdlib-js/stdlib/commit/4a927afaffbf44d28e2ac942fb5b6cfbe1455e35) - **refactor:** rename internal variable [(#13156)](https://github.com/stdlib-js/stdlib/pull/13156) _(by Philipp Burckhardt)_
 -   [`ee1f1a7`](https://github.com/stdlib-js/stdlib/commit/ee1f1a7b7d7de0dba506731a05698e0bb43b2d1c) - **docs:** fix wrong section order in `stats/base/dists` and `stats/strided` READMEs _(by Philipp Burckhardt)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan Sharma
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
